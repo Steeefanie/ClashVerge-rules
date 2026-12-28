@@ -1,7 +1,6 @@
 # ClashVerge-rules
 
-适用于 **Mihomo / Clash Verge Rev** 的分流规则集与完整配置模板，由
-[Steeefanie/QuantumultX-resources](https://github.com/Steeefanie/QuantumultX-resources) 的分流部分转换而来。
+为 Mihomo 和 Clash Verge Rev 提供分流规则与配置示例。规则由 [QuantumultX-resources](https://github.com/Steeefanie/QuantumultX-resources) 的分流配置转换而来。
 
 - 规则集只保存匹配条件，流量去向统一写在主配置中。
 - 上游文件按固定提交（从 Git 对象读取）快照到 `sources/qx/`，可**离线重建**，哈希记录在 `sources/upstream.lock.json`。
